@@ -1,13 +1,13 @@
-name = "Obscura's Simple Storage"
-filename = "obscuras_simple_storage-neoforge-mc1.21.1-v5.1.1.jar"
+name = "Simple Storage Remastered - Tom's Simple Storage Fork"
+filename = "simple_storage_remastered-neoforge-mc1.21.1-v6.0.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5078d346884c4dd68777f45d3aef4d4f331f48d7"
+hash = "d862404a47654babf61b91537f416b5ab760551b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9148643
+file-id = 10072693
 project-id = 1475987

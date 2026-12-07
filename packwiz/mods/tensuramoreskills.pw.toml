@@ -1,13 +1,13 @@
 name = "TensuraMoreSkills"
-filename = "tensuramoreskills-0.0.4.9.3.jar"
+filename = "tensuramoreskills-0.0.5.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5bbeb8664a2eb895a7ef642877c75113e8c8eb91"
+hash = "b3c18341329acc97f3ad296a28119e5d30fe5e70"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9097835
+file-id = 9945773
 project-id = 1399788
