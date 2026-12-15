@@ -1,13 +1,13 @@
 name = "First-person Model"
-filename = "firstperson-neoforge-2.7.3-mc1.21.1.jar"
+filename = "firstperson-neoforge-2.8.0-mc1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "6e0be1de6a5aab6cda8496984376a0114cf5a840"
+hash = "67c206d0b29c34775d1373bae9cf31862991760d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8990482
+file-id = 10220180
 project-id = 333287

@@ -1,13 +1,13 @@
 name = "(Sodium) Chloride"
-filename = "chloride-NEOFORGE-mc1.21.1-v1.8.1.jar"
+filename = "chloride-NEOFORGE-mc1.21.1-v2.0.3.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "50454011525e2862678b15d94484fd32a5a54dfb"
+hash = "6c9e3e1b75772b28b9ecf92d98e35d94a8e43469"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8462029
+file-id = 10289713
 project-id = 931925

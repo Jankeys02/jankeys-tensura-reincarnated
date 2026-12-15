@@ -1,13 +1,13 @@
 name = "Simple Voice Chat: Voice Physics"
-filename = "voice-physics-forge-neoforge-2.11.1+mc1.16.5-26.x.jar"
+filename = "voice-physics-forge-neoforge-2.13.0-mc1.16.5-26.x.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "888c01ed6aeca4e518f6c30bb61ff424896bac2d"
+hash = "2ddf504a699ea277c22bdea035a0fd3e43871e72"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9143289
+file-id = 10278783
 project-id = 1712556
